@@ -1,0 +1,6 @@
+{
+  "users": [
+    { "id": 1, "name": "Ana Torres", "email": "ana@example.com", "role": "Admin" },
+    { "id": 2, "name": "Luis Pérez", "email": "luis@example.com", "role": "User" }
+  ]
+}
